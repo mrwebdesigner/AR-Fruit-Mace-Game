@@ -35,8 +35,11 @@
             z-index: 10;
         }
     </style>
+    
 </head>
-let video;
+
+<body>
+    let video;
         let detector;
         let detections = [];
         let gameStarted = false;
@@ -158,7 +161,6 @@ function spawnFruit() {
             resizeCanvas(windowWidth, windowHeight);
             video.size(width, height);
         }
-<body>
     <div id="instructions">Scan a juice bottle to start the game!</div>
     <div id="score">Score: 0</div>
 </body>
